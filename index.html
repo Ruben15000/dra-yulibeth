@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Yulibeth Bermúdez · Mastóloga · Clínica de Mamas de Barquisimeto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 40px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .eyebrow{font-size:var(--t-eyebrow);letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+  .serif{font-family:var(--serif)}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:var(--r-sm);padding:16px 26px;font-size:15px;letter-spacing:.01em;transition:.2s}
+  .btn-primary{background:var(--terracota);color:#fff}
+  .btn-primary:hover{background:#d27f5e}
+  .btn-ghost{background:transparent;color:var(--primary);border:1.5px solid rgba(46,74,61,.35)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(250,243,234,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(43,38,32,.06)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brandmark{font-family:var(--serif);font-size:21px;letter-spacing:-.01em}
+  .brandmark small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);font-weight:600;margin-top:-2px}
+  nav .btn{padding:11px 20px;font-size:13.5px}
+
+  /* HERO */
+  .hero{padding:70px 0 90px;position:relative;overflow:hidden}
+  .hero .blob{position:absolute;border-radius:50%;filter:blur(80px);z-index:0}
+  .hero .blob.a{width:480px;height:480px;background:var(--durazno);opacity:.32;top:-160px;right:-120px}
+  .hero .blob.b{width:300px;height:300px;background:#EBD3B6;opacity:.4;bottom:-120px;left:-100px}
+  .hero .grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-.02em;margin:20px 0 0}
+  .hero .tl{font-family:var(--serif);font-style:italic;color:var(--primary);font-size:clamp(20px,2.6vw,28px);margin-top:18px}
+  .hero p.lead{font-size:17.5px;color:var(--text-muted);margin-top:24px;max-width:30em}
+  .hero p.lead b{color:var(--text);font-weight:600}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;align-items:center}
+  .hero .micro{font-size:13.5px;color:var(--text-muted);margin-top:16px}
+  .hero .micro b{color:var(--primary)}
+  /* hero photo */
+  .portrait{position:relative}
+  .portrait .frame{border-radius:28px;overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/5;background:var(--crema-2)}
+  .portrait .frame img{width:100%;height:100%;object-fit:cover}
+  .portrait .badge{position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:12px 18px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:11px}
+  .portrait .badge .d{width:34px;height:34px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:15px}
+  .portrait .badge .t1{font-weight:700;font-size:13px;line-height:1.2}
+  .portrait .badge .t2{font-size:11.5px;color:var(--text-muted)}
+
+  /* SECTION base */
+  section.block{padding:var(--section-y) 0}
+  .head{max-width:640px;margin-bottom:50px}
+  .head h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-.01em;margin-top:12px}
+  .head p{margin-top:14px;color:var(--text-muted);font-size:16.5px}
+
+  /* MOMENTOS */
+  .moments{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .moment{background:#fff;border-radius:var(--r-lg);padding:34px 30px;box-shadow:var(--shadow-sm);border-top:4px solid var(--durazno)}
+  .moment:nth-child(2){border-top-color:var(--terracota)}
+  .moment:nth-child(3){border-top-color:var(--primary)}
+  .moment .n{font-family:var(--serif);font-size:14px;color:var(--accent);letter-spacing:.04em}
+  .moment h3{font-family:var(--serif);font-weight:500;font-size:23px;margin:8px 0 6px}
+  .moment .q{font-style:italic;color:var(--text-muted);font-size:15px;margin-bottom:14px}
+  .moment p{font-size:15.5px;color:var(--text)}
+
+  /* GUIA */
+  .guide{background:var(--crema-2)}
+  .guide .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .guide .ph{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/5}
+  .guide .ph img{width:100%;height:100%;object-fit:cover}
+  .guide h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.6vw,38px);line-height:1.15;margin:10px 0 18px}
+  .guide p{font-size:16.5px;color:var(--text);margin-bottom:14px}
+  .guide p .hl{font-family:var(--serif);font-style:italic;color:var(--primary)}
+  .creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .creds span{font-size:13px;background:#fff;border:1px solid rgba(43,38,32,.08);color:var(--text);padding:8px 14px;border-radius:999px;font-weight:500}
+  .guide .cred-intro{font-size:14px;color:var(--text-muted);margin:22px 0 0;font-weight:600;letter-spacing:.02em;text-transform:uppercase}
+  .authstats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 30px;margin:26px 0 4px;padding:26px 30px;background:#fff;border-radius:var(--r-md);box-shadow:var(--shadow-sm)}
+  .authstats>div{display:flex;flex-direction:column}
+  .authstats b{font-family:var(--serif);font-weight:500;font-size:25px;color:var(--primary);line-height:1.05}
+  .authstats span{font-size:12.5px;color:var(--text-muted);margin-top:5px;line-height:1.35}
+  @media(max-width:880px){.authstats{gap:16px 20px;padding:22px}}
+
+  /* PLAN */
+  .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+  .step{position:relative;padding:34px 28px;background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow-sm)}
+  .step .num{width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;font-family:var(--serif);font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .step h3{font-family:var(--serif);font-weight:500;font-size:21px;margin-bottom:8px}
+  .step p{font-size:15px;color:var(--text-muted)}
+  .plan-kicker{text-align:center;margin-top:42px;font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,30px);color:var(--primary)}
+
+  /* MITOS */
+  .myths{background:var(--crema-2)}
+  .mlist{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .myth{display:flex;gap:18px;background:#fff;border-radius:var(--r-md);padding:24px 26px;box-shadow:var(--shadow-sm)}
+  .myth .x{flex:none;width:30px;height:30px;border-radius:50%;background:rgba(193,110,79,.14);color:var(--terracota);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+  .myth .mytht{font-weight:600;font-size:15.5px;margin-bottom:3px}
+  .myth .mythr{font-size:14.5px;color:var(--text-muted)}
+  .myth .mythr b{color:var(--primary)}
+  .myths .note{margin-top:30px;font-size:15px;color:var(--text-muted);font-style:italic}
+
+  /* CTA FINAL */
+  .final{background:linear-gradient(160deg,var(--verde) 0%,#233a30 100%);color:#F3ECE0;text-align:center;position:relative;overflow:hidden}
+  .final .rb{position:absolute;width:380px;height:380px;border-radius:50%;background:var(--terracota);opacity:.16;filter:blur(20px);top:-120px;left:-80px}
+  .final .rb2{position:absolute;width:300px;height:300px;border-radius:50%;background:var(--durazno);opacity:.14;filter:blur(20px);bottom:-120px;right:-60px}
+  .final .inner{position:relative;z-index:2;max-width:680px;margin:0 auto}
+  .final .eyebrow{color:var(--durazno)}
+  .final h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,56px);margin:14px 0 18px;line-height:1.05}
+  .final p{font-size:18px;color:#D8E0D6;margin-bottom:32px}
+  .final .btn-call{background:var(--terracota);color:#fff;font-size:17px;padding:18px 36px;box-shadow:0 10px 28px rgba(193,110,79,.4)}
+  .final .btn-call:hover{background:#d27f5e}
+  .final .region{margin-top:26px;font-size:14px;color:#A9BDB0}
+
+  /* FOOTER */
+  footer{background:var(--carbon);color:#C9C0B5;padding:54px 0;text-align:center}
+  footer .fm{font-family:var(--serif);font-size:24px;color:#F3ECE0}
+  footer .ftl{font-family:var(--serif);font-style:italic;color:var(--durazno);margin-top:6px;font-size:17px}
+  footer .fmeta{font-size:12.5px;letter-spacing:.05em;margin-top:18px;color:#8B8378;line-height:1.8}
+
+  /* disclaimer ejemplo */
+  .demo-flag{background:var(--terracota);color:#fff;text-align:center;font-size:12.5px;padding:8px 16px;letter-spacing:.03em;font-weight:500}
+
+  /* micro cue momentos */
+  .moments-cue{text-align:center;margin-top:36px;font-size:16.5px;color:var(--text-muted)}
+  .moments-cue b{color:var(--primary);font-style:italic;font-family:var(--serif);font-weight:400}
+
+  /* prueba social */
+  .proof .head{margin-left:auto;margin-right:auto;text-align:center}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:44px}
+  .pillar{text-align:center;padding:24px}
+  .pillar .ic{font-size:32px;margin-bottom:14px}
+  .pillar h3{font-family:var(--serif);font-weight:500;font-size:20px;margin-bottom:8px}
+  .pillar p{font-size:15px;color:var(--text-muted)}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .review{background:#fff;border-radius:var(--r-md);padding:26px;box-shadow:var(--shadow-sm)}
+  .review .stars{color:#E0A93B;letter-spacing:2px;font-size:15px;margin-bottom:12px}
+  .review p{font-style:italic;font-size:15px;color:var(--text);line-height:1.55}
+  .review .who{margin-top:14px;font-size:12.5px;color:var(--text-muted);font-weight:600}
+  .reviews-note{margin-top:26px;font-size:13px;color:var(--text-muted);font-style:italic;text-align:center;max-width:620px;margin-left:auto;margin-right:auto}
+
+  /* vision de exito */
+  .success{background:linear-gradient(160deg,#F4E9D9,#EAD7BF);text-align:center}
+  .success .inner{max-width:700px;margin:0 auto}
+  .success .big{font-family:var(--serif);font-weight:400;font-size:clamp(23px,3.4vw,33px);line-height:1.45;color:var(--carbon);margin-top:16px}
+  .success .big b{color:var(--primary);font-style:italic;font-weight:400}
+
+  /* sticky cta */
+  .sticky-cta{position:fixed;right:24px;bottom:24px;z-index:60}
+  .sticky-cta a{box-shadow:0 12px 32px rgba(46,74,61,.4)}
+
+  @media(max-width:880px){
+    .pillars,.reviews{grid-template-columns:1fr}
+    .sticky-cta{left:16px;right:16px;bottom:14px}
+    .sticky-cta a{display:block;text-align:center}
+  }
+
+  @media(max-width:880px){
+    .wrap{padding:0 22px}
+    .hero .grid{grid-template-columns:1fr;gap:40px}
+    .portrait{max-width:380px;margin:0 auto}
+    .moments,.plan,.mlist{grid-template-columns:1fr}
+    .guide .grid{grid-template-columns:1fr;gap:32px}
+    .guide .ph{max-width:340px;margin:0 auto}
+    nav .brandmark small{display:none}
+  }
+</style>
+</head>
+<body>
+
+  <div class="demo-flag">EJEMPLO DE DIRECCIÓN VISUAL · foto de referencia generada para mostrar el estándar — en producción va la foto real de la Dra. Yulibeth</div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="wrap">
+      <div class="brandmark">Dra. Yulibeth Bermúdez<small>Mastóloga · Barquisimeto</small></div>
+      <a href="#agenda" class="btn btn-primary">Agenda cita</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="blob a"></div>
+    <div class="blob b"></div>
+    <div class="wrap grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Bajo el respaldo de la Clínica de Mamas de Barquisimeto</div>
+        <h1>Del miedo a la esperanza, con palabras que no te asustan.</h1>
+        <div class="tl">«Te explicamos, no te asustamos»</div>
+        <p class="lead">Una pelotica en la mamografía, un examen que te toca cumplir, o un diagnóstico que enfrentar. En cualquiera de los tres momentos, <b>te explico qué tienes, qué viene y quién te acompaña</b> — con rigor y sin susto.</p>
+        <div class="ctas">
+          <a href="#agenda" class="btn btn-primary">Agenda con la Dra. Yulibeth →</a>
+          <a href="#momentos" class="btn btn-ghost">¿En qué momento estás?</a>
+        </div>
+        <div class="micro">Agenda en la Clínica de Mamas de Barquisimeto · <b>+58 414-533 5599</b></div>
+      </div>
+      <div class="portrait">
+        <div class="frame"><img src="foto-ejemplo-doctora.png" alt="Dra. Yulibeth Bermúdez, mastóloga"></div>
+        <div class="badge">
+          <div class="d">YB</div>
+          <div>
+            <div class="t1">Mastóloga certificada</div>
+            <div class="t2">Sociedad Venezolana de Mastología</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOMENTOS -->
+  <section class="block" id="momentos">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Estás en buenas manos</div>
+        <h2>¿En cuál de estos momentos estás?</h2>
+        <p>En los tres te atiendo con la misma calma. Lo que cambia es el plan.</p>
+      </div>
+      <div class="moments">
+        <div class="moment">
+          <div class="n">01</div>
+          <h3>Me toca chequearme</h3>
+          <div class="q">«Cumplí 40 / me dijeron que es hora»</div>
+          <p>Te explico qué te toca, cuándo y por qué — sin susto innecesario. La pesquisa a tiempo es la mejor protección que existe.</p>
+        </div>
+        <div class="moment">
+          <div class="n">02</div>
+          <h3>Me encontraron algo</h3>
+          <div class="q">«Salió algo raro en la mamografía»</div>
+          <p>Vemos juntas qué significa, con calma y un plan claro de los siguientes pasos. Si hace falta una biopsia, te explico cada cosa — es rutina, sin dolor.</p>
+        </div>
+        <div class="moment">
+          <div class="n">03</div>
+          <h3>Ya tengo un diagnóstico</h3>
+          <div class="q">«Me dijeron que tengo»</div>
+          <p>Esperanza realista, un plan de tratamiento claro y un equipo multidisciplinario que se reúne para tu caso. No vas a estar sola en esto.</p>
+        </div>
+      </div>
+      <p class="moments-cue">¿Te identificaste con alguno? <b>Ahí mismo empezamos</b> — sin susto, a tu ritmo.</p>
+    </div>
+  </section>
+
+  <!-- GUIA -->
+  <section class="block guide">
+    <div class="wrap grid">
+      <div class="ph"><img src="foto-ejemplo-doctora.png" alt="Dra. Yulibeth Bermúdez"></div>
+      <div>
+        <div class="eyebrow">Quién te va a acompañar</div>
+        <h2>Una subespecialista dedicada solo a la mama.</h2>
+        <p>A diferencia del cirujano general o del ginecólogo que también ve mama, la <b>Dra. Yulibeth Bermúdez</b> hizo un <b>fellowship dedicado exclusivamente a la mastología</b>. Es lo único que atiende — con protocolos actualizados al día y un equipo multidisciplinario que se reúne para cada caso.</p>
+        <div class="authstats">
+          <div><b>Fellowship</b><span>subespecialidad enfocada solo en la mama</span></div>
+          <div><b>16 años</b><span>de trayectoria médica · UCLA desde 2010</span></div>
+          <div><b>SVM</b><span>miembro y ponente en simposios 2025</span></div>
+          <div><b>IA</b><span>formación en ultrasonido mamario</span></div>
+        </div>
+        <p class="cred-intro">Su formación, en detalle</p>
+        <div class="creds">
+          <span>Médico Cirujano · UCLA 2010</span>
+          <span>Cirujano General · UCLA 2016</span>
+          <span>Fellowship en Mastología · 2018–2020</span>
+          <span>Adjunta · Clínica de Mamas Bqto</span>
+          <span>Miembro · Sociedad Venezolana de Mastología</span>
+          <span>Trabajos científicos · congresos 2022 y 2025</span>
+          <span>Ponente · Simposios SVM 2025</span>
+        </div>
+        <p style="margin-top:22px">Eligió esta especialidad en un hospital oncológico, viendo llegar a mujeres tarde por miedo a consultar. Por eso explica todo con calma — <span class="hl">una calma que se apoya en saber de verdad.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRUEBA SOCIAL -->
+  <section class="block proof">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Por qué confían en ella</div>
+        <h2>No estás eligiendo sola</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="ic">🏥</div>
+          <h3>Una institución de referencia</h3>
+          <p>Forma parte de la Clínica de Mamas de Barquisimeto, referente en salud mamaria del occidente desde 1994.</p>
+        </div>
+        <div class="pillar">
+          <div class="ic">🎓</div>
+          <h3>Aval del gremio</h3>
+          <p>Miembro de la Sociedad Venezolana de Mastología, formada bajo el Dr. Jorge Uribe, expresidente de la SVM.</p>
+        </div>
+        <div class="pillar">
+          <div class="ic">📍</div>
+          <h3>Pacientes de todo el occidente</h3>
+          <p>Mujeres viajan desde 6 estados — Lara, Barinas, Portuguesa, Yaracuy, Trujillo y Mérida — para atenderse aquí.</p>
+        </div>
+      </div>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div><p>«Salí de la consulta con calma y un plan claro. Por fin entendí lo que tenía.»</p><div class="who">— Paciente de pesquisa</div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Me transmite serenidad. Explica todo con detalle y sin asustar.»</p><div class="who">— Paciente en seguimiento</div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«La busqué por nombre después de verla en redes. Valió cada minuto del viaje.»</p><div class="who">— Paciente de otra ciudad</div></div>
+      </div>
+      <p class="reviews-note">Reseñas ilustrativas basadas en cómo describen las pacientes su consulta. Las reseñas reales de Google a nombre de la Dra. Yulibeth se construyen en los primeros meses.</p>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="block">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Cómo es tu consulta</div>
+        <h2>Tres pasos, a tu ritmo</h2>
+        <p>Sin tecnicismos que asusten. Sabes en todo momento dónde estás parada.</p>
+      </div>
+      <div class="plan">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Conversamos con calma</h3>
+          <p>Vemos juntas qué tienes, qué muestra tu mamografía o tu autoexamen, y qué significa cada cosa en palabras que entiendas.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Decidimos qué hacer</h3>
+          <p>Si hace falta una biopsia o un estudio adicional, te explico paso a paso. Sin dolor y sin preparación. Es rutina.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Caminamos juntas</h3>
+          <p>Si todo está bien, seguimiento tranquilo. Si hay algo que tratar, un plan claro con un equipo que se reúne para tu caso.</p>
+        </div>
+      </div>
+      <div class="plan-kicker">Calma · Claridad · Equipo</div>
+    </div>
+  </section>
+
+  <!-- MITOS -->
+  <section class="block myths">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Sin miedos heredados</div>
+        <h2>Lo que te dijeron no siempre es verdad</h2>
+        <p>Algunos de los mitos que paralizan a tantas mujeres — y la realidad clínica detrás.</p>
+      </div>
+      <div class="mlist">
+        <div class="myth">
+          <div class="x">✕</div>
+          <div><div class="mytht">«La biopsia riega el cáncer»</div><div class="mythr">Mito viejísimo. La biopsia es rutina y <b>no riega nada</b>.</div></div>
+        </div>
+        <div class="myth">
+          <div class="x">✕</div>
+          <div><div class="mytht">«Si me duele, es algo malo»</div><div class="mythr">El dolor de mama <b>casi nunca</b> significa lo que crees. Te explico cuándo sí preocuparse.</div></div>
+        </div>
+        <div class="myth">
+          <div class="x">✕</div>
+          <div><div class="mytht">«Solo me reviso si siento algo»</div><div class="mythr">Si esperas a sentir algo, <b>puede ser tarde</b>. La pesquisa empieza antes.</div></div>
+        </div>
+        <div class="myth">
+          <div class="x">✕</div>
+          <div><div class="mytht">«La mamografía duele muchísimo»</div><div class="mythr">Hablemos del dolor <b>real</b> y de la radiación de verdad — no de la que te contaron.</div></div>
+        </div>
+      </div>
+      <p class="note">Cada semana desmonto uno de estos mitos en mi Instagram, en menos de un minuto.</p>
+    </div>
+  </section>
+
+  <!-- VISION DE EXITO -->
+  <section class="block success">
+    <div class="wrap inner">
+      <div class="eyebrow" style="color:var(--accent)">Cómo te vas a sentir</div>
+      <p class="big">Sales con tu sobre en la mano — pero ya no asusta. <b>Sabes qué te pasa. Sabes qué viene. Sabes quién te acompaña.</b> Tu esposo deja de buscar en Google. Y esa noche, por primera vez en una semana, duermes.</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="block final" id="agenda">
+    <div class="rb"></div><div class="rb2"></div>
+    <div class="wrap inner">
+      <div class="eyebrow">Tu próximo paso</div>
+      <h2>Agenda con la Dra. Yulibeth</h2>
+      <p>En la Clínica de Mamas de Barquisimeto atienden varias especialistas. Para que te vea la <b>Dra. Yulibeth Bermúdez</b>, al llamar pide tu cita <b>específicamente con ella</b>.</p>
+      <a href="tel:+584145335599" class="btn btn-call">📞 Llamar: +58 414-533 5599</a>
+      <div class="region">Atiendo a mujeres de todo el occidente: Lara · Barinas · Portuguesa · Yaracuy · Trujillo · Mérida</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="fm">Dra. Yulibeth Bermúdez</div>
+      <div class="ftl">«Te explicamos, no te asustamos»</div>
+      <div class="fmeta">
+        Mastóloga · Clínica de Mamas de Barquisimeto · Sociedad Venezolana de Mastología<br>
+        Este contenido es educativo y no reemplaza una consulta médica presencial.
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA -->
+  <div class="sticky-cta"><a href="#agenda" class="btn btn-primary">📞 Agenda con la Dra. Yulibeth</a></div>
+
+  <script>
+    // El sticky aparece solo al pasar el hero y se oculta al llegar al CTA final
+    (function(){
+      var s=document.querySelector('.sticky-cta');
+      s.style.transition='opacity .3s ease';
+      function upd(){
+        var nearEnd=(document.body.scrollHeight - window.scrollY - window.innerHeight) < 420;
+        var show=window.scrollY>560 && !nearEnd;
+        s.style.opacity=show?'1':'0';
+        s.style.pointerEvents=show?'auto':'none';
+      }
+      upd(); window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd);
+    })();
+  </script>
+
+</body>
+</html>
