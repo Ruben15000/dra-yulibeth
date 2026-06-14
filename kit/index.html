@@ -1,0 +1,731 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Kit de Contenido 60 días · Dra. Yulibeth Bermúdez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#FAF3EA;--crema-2:#F3E7D6;--durazno:#E6B89C;--terracota:#C16E4F;--verde:#2E4A3D;--carbon:#2B2620;--soft:#6B6157;--serif:'Fraunces',Georgia,serif;--sans:'Figtree',sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--crema-2);color:var(--carbon);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+mark{background:var(--durazno);color:var(--carbon);padding:1px 6px;border-radius:5px;font-weight:600}
+/* portada */
+.cover{background:radial-gradient(120% 90% at 50% 0%,#FFFBF5,var(--crema) 60%,var(--crema-2));text-align:center;padding:70px 24px 56px}
+.cover .kick{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--terracota);font-weight:700}
+.cover h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,6vw,52px);line-height:1.06;margin:14px 0 8px;color:var(--carbon)}
+.cover .sub{font-family:var(--serif);font-style:italic;color:var(--verde);font-size:clamp(18px,3vw,24px)}
+.cover .who{margin-top:18px;font-size:14px;color:var(--soft);letter-spacing:.04em}
+/* intro / como usar */
+.panel{background:#fff;border-radius:20px;padding:30px 32px;margin:26px 0;box-shadow:0 10px 34px rgba(43,38,32,.08)}
+.panel h3{font-family:var(--serif);font-weight:500;font-size:22px;margin-bottom:14px;color:var(--carbon)}
+.panel p{font-size:15.5px;margin-bottom:10px}
+.panel ul{list-style:none;display:grid;gap:9px;margin-top:8px}
+.panel li{font-size:15px;padding-left:26px;position:relative}
+.panel li::before{content:"›";position:absolute;left:8px;color:var(--terracota);font-weight:700}
+.rules-li.ok::before{content:"✅";left:0}
+.rules-li.meta::before{content:"🚦";left:0}
+.rules-li.no::before{content:"⛔";left:0}
+.rules-li{padding-left:28px}
+/* calendario */
+.cal{width:100%;border-collapse:separate;border-spacing:8px}
+.cal th{background:var(--verde);color:#F3ECE0;font-family:var(--serif);font-weight:500;font-size:14px;padding:10px;border-radius:10px;width:64px;vertical-align:middle}
+.cal td{background:var(--crema);border-radius:10px;padding:0;width:50%}
+.cal td a{display:block;padding:12px 14px;text-decoration:none;color:var(--carbon);font-size:13.5px;font-weight:600;height:100%}
+.cal td a:hover{background:#fff}
+.cal td b{color:var(--terracota)}
+.cal .tip{display:block;font-weight:500;color:var(--soft);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;margin-top:3px}
+/* ficha */
+.ficha{background:var(--crema);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(43,38,32,.1);margin:30px 0;scroll-margin-top:16px}
+.fhead{color:#F8F1E7;padding:26px 32px}
+.fhead .row{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.fhead .num{font-family:var(--serif);font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.fhead h2{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.12;margin-top:7px}
+.fhead .intern{font-size:12px;opacity:.8;margin-top:7px}
+.badges{display:flex;gap:7px;flex-wrap:wrap;padding-top:3px}
+.badge{font-size:11.5px;font-weight:600;background:rgba(255,255,255,.16);padding:5px 11px;border-radius:999px}
+.fbody{padding:28px 32px}
+.sec{margin-bottom:24px} .sec:last-child{margin-bottom:0}
+.label{display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terracota);margin-bottom:11px}
+.label .ic{font-size:16px}
+.hook{background:#fff;border-left:5px solid var(--terracota);border-radius:13px;padding:20px 22px}
+.hook .said{font-family:var(--serif);font-size:21px;line-height:1.3}
+.hook .note{font-size:13.5px;color:var(--soft);font-style:italic;margin-top:9px}
+.hook .screen{margin-top:12px;font-size:13.5px;color:var(--verde);font-weight:600}
+.hook .screen b{background:var(--durazno);color:var(--carbon);padding:2px 9px;border-radius:6px}
+ol.guion{list-style:none;counter-reset:g}
+ol.guion li{counter-increment:g;position:relative;padding:13px 0 13px 44px;border-bottom:1px dashed rgba(43,38,32,.12)}
+ol.guion li:last-child{border-bottom:none}
+ol.guion li::before{content:counter(g);position:absolute;left:0;top:12px;width:29px;height:29px;background:var(--verde);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:14px}
+ol.guion .says{font-size:16px}
+ol.guion .dir{display:block;font-size:13px;color:var(--soft);font-style:italic;margin-top:4px}
+.cta-box{background:var(--durazno);border-radius:13px;padding:16px 20px;font-size:16px;font-family:var(--serif);color:var(--carbon)}
+.metasafe{background:#fff;border:2px solid var(--terracota);border-radius:15px;padding:20px 22px}
+.metasafe .label{color:var(--terracota)}
+.metasafe table{width:100%;border-collapse:collapse}
+.metasafe td{padding:7px 6px;font-size:14px;vertical-align:top;border-bottom:1px solid rgba(43,38,32,.07)}
+.metasafe tr:last-child td{border-bottom:none}
+.metasafe .no{color:#B23A3A;font-weight:600;white-space:nowrap}
+.metasafe .arrow{color:var(--soft);padding:0 4px}
+.metasafe .yes{color:var(--verde);font-weight:600}
+.thelyan{background:var(--verde);color:#EAF0EA;border-radius:15px;padding:22px 24px}
+.thelyan .label{color:var(--durazno)}
+.thelyan ul{list-style:none}
+.thelyan li{padding:6px 0 6px 22px;position:relative;font-size:14px}
+.thelyan li::before{content:"✂";position:absolute;left:0;color:var(--durazno);font-size:11px;top:8px}
+.thelyan li.warn::before{content:"⚠";color:#F0C25A}
+.copy{background:#fff;border:1.5px dashed var(--terracota);border-radius:13px;padding:22px;position:relative}
+.copy .tagcopy{position:absolute;top:-11px;left:18px;background:var(--terracota);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;padding:3px 12px;border-radius:999px;text-transform:uppercase}
+.copy p{font-size:14.5px;margin:0 0 9px}
+.copy .tags{color:var(--terracota);font-weight:600;font-size:13.5px}
+.foot{text-align:center;padding:40px 20px 60px;color:var(--soft);font-size:13px}
+.foot .ft{font-family:var(--serif);font-style:italic;color:var(--verde);font-size:18px;margin-bottom:8px}
+.demo{background:var(--terracota);color:#fff;text-align:center;font-size:12.5px;padding:8px;font-weight:600;letter-spacing:.03em}
+@media(max-width:620px){.cal td a{font-size:12px} .fhead,.fbody,.panel{padding-left:20px;padding-right:20px}}
+</style></head><body>
+<div class="demo">KIT INTERNO DE TRABAJO · para Yulibeth + Thelyan · no se publica este documento</div>
+<div class="cover">
+  <div class="kick">ModoIngenia × Dra. Yulibeth</div>
+  <h1>Kit de Contenido · 60 días</h1>
+  <div class="sub">«Te explicamos, no te asustamos»</div>
+  <div class="who">16 reels listos para grabar · guion + edición + copy</div>
+</div>
+<div class="wrap">
+
+  <div class="panel">
+    <h3>👋 Cómo usar este kit</h3>
+    <p><b>Para Yulibeth:</b> cada ficha es una receta. Solo lee el bloque <b>“Lo que dices”</b> natural, frente a la cámara, acentuando las palabras marcadas. No tienes que memorizar nada ni inventar — ya está todo escrito.</p>
+    <p><b>Para Thelyan:</b> graban todo en 1–2 sesiones de bloque. Tú editas siguiendo <b>“Indicaciones para Thelyan”</b> y publicas con el <b>“Copy del post”</b> tal cual (ya está cuidado para Meta).</p>
+    <p><b>Ritmo:</b> 2 reels por semana, 8 semanas. El calendario de abajo dice qué va cuándo.</p>
+  </div>
+
+  <div class="panel">
+    <h3>🔒 Reglas de oro (válidas para los 16)</h3>
+    <ul>
+      <li class="rules-li ok">Esperanza realista — nunca “te curo” ni “garantizo”. Se dice “se puede”.</li>
+      <li class="rules-li ok">Honestidad: si hay molestia o esfuerzo, se dice (no minimizamos).</li>
+      <li class="rules-li meta">Lenguaje Meta-safe en todo lo publicado (texto en pantalla, copy, hashtags). En <b>stories</b> sí puedes ser más directa.</li>
+      <li class="rules-li no">Thelyan NO responde dudas médicas en comentarios — las deriva a consulta.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>🗓️ Calendario de 8 semanas</h3>
+    <table class="cal"><tr><th>Sem 1</th><td><a href="#reel1"><b>#01</b> ¿Ese examen duele tanto como dicen?<span class="tip">Mito</span></a></td><td><a href="#reel2"><b>#02</b> Por qué elegí la salud mamaria — historia del postgrado oncológico<span class="tip">Origin</span></a></td></tr><tr><th>Sem 2</th><td><a href="#reel3"><b>#03</b> Mito: solo me reviso si siento algo<span class="tip">Mito</span></a></td><td><a href="#reel4"><b>#04</b> Escena: '¿Me voy a quedar sin mi pecho?' — cirugía conservadora y esperanza realista<span class="tip">Escena</span></a></td></tr><tr><th>Sem 3</th><td><a href="#reel5"><b>#05</b> Mito: 'lo que ninguna mujer quiere oír' equivale a muerte<span class="tip">Mito</span></a></td><td><a href="#reel6"><b>#06</b> Mito: si me duele, es algo malo<span class="tip">Mito</span></a></td></tr><tr><th>Sem 4</th><td><a href="#reel7"><b>#07</b> Ginecóloga vs Mastóloga: roles claros<span class="tip">Reposición</span></a></td><td><a href="#reel8"><b>#08</b> Mito: la biopsia 'riega' lo malo<span class="tip">Mito</span></a></td></tr><tr><th>Sem 5</th><td><a href="#reel9"><b>#09</b> Mito: pierdo el pecho completo, sí o sí<span class="tip">Mito</span></a></td><td><a href="#reel10"><b>#10</b> Escena: '¿Me toca el tratamiento fuerte?'<span class="tip">Escena</span></a></td></tr><tr><th>Sem 6</th><td><a href="#reel11"><b>#11</b> Mito: todas empiezan a los 40 / cada 2 años<span class="tip">Mito</span></a></td><td><a href="#reel12"><b>#12</b> ¿Me puedo curar? — respuesta con esperanza realista<span class="tip">Escena</span></a></td></tr><tr><th>Sem 7</th><td><a href="#reel13"><b>#13</b> Reposición del consejo 'tócate para que no te toque'<span class="tip">Reposición</span></a></td><td><a href="#reel14"><b>#14</b> Mito: con implantes no puedes hacerte estudios ni tomar muestras<span class="tip">Mito</span></a></td></tr><tr><th>Sem 8</th><td><a href="#reel15"><b>#15</b> Mito: el tratamiento por la vena de hoy es igual al de hace 20 años<span class="tip">Mito</span></a></td><td><a href="#reel16"><b>#16</b> Por qué la Dra no usa 'esa palabra' en la primera visita<span class="tip">Origin</span></a></td></tr></table>
+  </div>
+
+</div>
+<div class="wrap">
+  <section class="ficha" id="reel1">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #01 · Mito</div>
+          <h2>¿Ese examen duele tanto como dicen?</h2>
+          <div class="intern">Tema interno: la mamografía (MMG) · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 1</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿Le tienes miedo a ese examen por el <mark>dolor</mark>? Hablemos claro.»</div>
+          <div class="note">⤷ Acentúa <b>“dolor”</b>. Acentúa “dolor”: bájale la voz, como contando un secreto. Mira fijo a la cámara.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Te da miedo por el DOLOR? 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Mira, te entiendo. Casi todas mis pacientes llegan con ese miedo — algo escuchaste, algo te contaron.»</span><span class="dir">Tono cálido, cercano. Aquí validas, no corriges.</span></li><li><span class="says">«La verdad es esta: sí se siente una <mark>presión</mark> por unos segundos, no te voy a mentir. Pero dura <mark>poquito</mark>, y casi todas esperaban algo mucho peor.»</span><span class="dir">Gesto con los dedos: “poquito”. Honesta y tranquila.</span></li><li><span class="says">«Es una molestia de un momento a cambio de algo enorme: ver todo <mark>a tiempo</mark>.»</span><span class="dir">Sonrisa suave.</span></li><li><span class="says">«Lo que de verdad no se puede soportar es enterarte <mark>tarde</mark> de algo que pudimos encontrar temprano. Revisarte a tiempo lo cambia todo.»</span><span class="dir">Mirada directa, serena. Esta es la frase que más pesa.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Dudas sobre cuándo te toca a ti? Te dejo abajo cómo verlo. Y si quieres, escríbeme.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">mamografía</td><td class="arrow">→</td><td class="yes">“ese examen” · “estudio de imagen” · “MMG”</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">“salud mamaria” · 🎀</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">“pecho” · “senos” · 🎀</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Subtítulos palabra por palabra, fuente grande, sin colores chillones</li><li>Resaltar en terracota: “presión”, “poquito”, “a tiempo”, “tarde”</li><li class="warn">En el texto en pantalla NO escribir “mamografía” ni “cáncer” — usar “ese examen” / 🎀</li><li class="warn">Nada de imágenes médicas reales (ecografías, etc.) — solo la cara de Yuli + texto/gráficos</li><li>Música instrumental suave, muy bajita — nada en los primeros 3s</li><li>Cortes cada 3–5 seg, ritmo calmado · máximo 60 seg · sin transiciones TikTok ni stickers</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>¿Ese examen “que aprieta” te da miedo? Te hablo claro. 🎀</p><p>Casi todas mis pacientes llegan con ese miedo. La verdad: sí se siente una presión por unos segundos. Pero dura poquito, y la mayoría esperaba algo mucho peor.</p><p>Es una molestia de un momento a cambio de algo enorme: ver todo a tiempo. No dejes que el miedo te haga posponer ese chequeo. 💛</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #autocuidado #prevención #bienestarfemenino #mujeresBarquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel2">
+    <div class="fhead" style="background:#9B6A8A">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #02 · Origin</div>
+          <h2>Por qué elegí la salud mamaria — historia del postgrado oncológico</h2>
+          <div class="intern">Tema interno: La Dra. Yulibeth explica el momento que definió su especialidad: ver llegar pacientes demasiado tarde por miedo. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 1</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿Por qué decidí dedicarme a esto? La respuesta no es la que esperas.»</div>
+          <div class="note">⤷ Acentúa <b>“no es la que esperas”</b>. Mirar directo a cámara con una leve sonrisa cálida, pausa breve antes de 'no es la que esperas'. Tono íntimo, como contando un secreto.</div>
+          <div class="screen">📺 Texto en pantalla: <b>La razón que cambió mi camino 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Yo hice mi postgrado de cirugía en un hospital oncológico. Y lo que vi ahí me <mark>marcó para siempre</mark>.»</span><span class="dir">Voz pausada, mirada seria pero cálida. Dejar que el peso de las palabras respire.</span></li><li><span class="says">«Llegaban mujeres — <mark>mujeres como tú, como yo</mark> — pero llegaban tarde. No porque no supieran que algo pasaba. Sino porque tenían <mark>miedo de saber</mark>.»</span><span class="dir">Ligero asentimiento con la cabeza. Voz que baja un tono, casi íntima. Pausa después de 'miedo de saber'.</span></li><li><span class="says">«Y yo me pregunté: ¿qué pasa si alguien las <mark>acompaña desde antes</mark>? ¿Antes del susto, antes de la urgencia, antes del miedo?»</span><span class="dir">Gesto suave con la mano, como señalando hacia adelante. Tono esperanzador, no dramático.</span></li><li><span class="says">«Por eso estoy aquí. Para ser esa persona en tu camino. No cuando ya no hay opciones — <mark>sino cuando todavía las hay todas</mark>.»</span><span class="dir">Cierre con sonrisa genuina, mirada directa a cámara. Tono cálido y firme al mismo tiempo.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Si quieres que hablemos, escríbeme. El primer paso es solo una conversación.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que ninguna mujer quiere oír</td></tr><tr><td class="no">tumor</td><td class="arrow">→</td><td class="yes">algo que preocupaba</td></tr><tr><td class="no">mortalidad</td><td class="arrow">→</td><td class="yes">llegaban tarde</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Texto en pantalla al inicio: 'La razón que cambió mi camino 💗' — tipografía suave, fondo neutro.</li><li class="warn">Ningún texto en pantalla puede incluir palabras rojas: sin 'cáncer', sin 'tumor', sin 'mama'.</li><li>Intercalar fotos personales si las hay (Yuli en ambiente clínico o de estudio) — nunca imágenes médicas reales de pacientes.</li><li class="warn">Sin imágenes de cirugías, resultados de estudios ni registros clínicos reales bajo ningún concepto.</li><li>Música de fondo: instrumental suave, emotiva pero no melodramática. Que baje al 20% cuando ella habla.</li><li>Al final: nombre completo + especialidad + clínica en pantalla, 3 segundos estáticos antes del corte.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Hay una respuesta detrás de por qué elegí este camino, y no es la que la mayoría espera oír.</p><p>Durante mi postgrado de cirugía, trabajé en un hospital oncológico. Y vi algo que no pude ignorar: mujeres que llegaban tarde — no por descuido, sino por miedo. Miedo de saber. Miedo de enfrentar. Y eso me partió el alma como mujer y como médica.</p><p>Desde ese día supe que quería ser parte del antes. Acompañarte cuando todavía todas las opciones están abiertas. Porque la información, la confianza y el chequeo a tiempo cambian historias. Y cambiar historias es exactamente lo que vine a hacer.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #autocuidado #bienestarfemenino #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel3">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #03 · Mito</div>
+          <h2>Mito: solo me reviso si siento algo</h2>
+          <div class="intern">Tema interno: Desmonta la creencia de que el chequeo es solo para cuando hay síntomas; la pesquisa empieza antes. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 2</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Si esperas a sentir algo para revisarte, puede ser tarde.»</div>
+          <div class="note">⤷ Acentúa <b>“puede ser tarde”</b>. Directo a cámara, tono serio pero sin alarmar. Pausa notable después de 'tarde'. No amenazante — firme y cuidadosa.</div>
+          <div class="screen">📺 Texto en pantalla: <b>⚠️ Esto lo escucho en consulta todo el tiempo</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Entiendo por qué piensas así. Si no sientes nada, todo está bien, ¿verdad? Mira, <mark>tiene lógica</mark> — así funciona el cuerpo con casi todo lo demás.»</span><span class="dir">Tono comprensivo, asintiendo levemente. Validar antes de corregir.</span></li><li><span class="says">«Pero la salud de tus senos funciona diferente. Lo que más nos preocupa como médicas a veces <mark>no duele, no se mueve, no molesta</mark>. Se detecta con un estudio — no con las manos ni con el dolor.»</span><span class="dir">Cambio sutil de tono: más pedagógico, claro. No dramático. Como explicando en consulta.</span></li><li><span class="says">«Por eso la pesquisa — el chequeo — <mark>empieza antes de cualquier síntoma</mark>. No para buscar algo malo. Para confirmar que todo está bien. Y si hay algo, atraparlo cuando todavía es pequeño.»</span><span class="dir">Gesto con la mano que ilustra 'pequeño'. Tono esperanzador, no catastrófico.</span></li><li><span class="says">«¿Cuándo fue tu último chequeo? Si tienes que pensarlo mucho, <mark>ya es momento de agendarlo</mark>.»</span><span class="dir">Sonrisa amable, mirada directa. Tono que invita, no que regaña.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Te ayudo a saber cuándo y cómo empezar. Escríbeme y lo revisamos juntas.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que más nos preocupa</td></tr><tr><td class="no">mamografía</td><td class="arrow">→</td><td class="yes">estudio de imagen / ese examen</td></tr><tr><td class="no">tumor</td><td class="arrow">→</td><td class="yes">algo pequeño</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Hook en pantalla: '⚠️ Esto lo escucho en consulta todo el tiempo' — letra negrita, fondo oscuro para contraste.</li><li class="warn">Revisar que ningún texto en pantalla use 'cáncer', 'mamografía' ni 'mama' — sustituir según guía Meta-safe.</li><li>Subtítulos activos en todo el reel — el algoritmo premia el tiempo de visualización y muchas ven sin audio.</li><li>Transición visual entre el momento de 'validar el mito' y el momento de 'la realidad': puede ser un corte limpio o un cambio de plano.</li><li class="warn">Sin imágenes médicas reales, resultados de estudios ni ecografías en pantalla.</li><li>Cierre: nombre + especialidad + 'Clínica de Mamas · Barquisimeto' en pantalla 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>"Me reviso cuando sienta algo." Es lo que me dicen casi todas las semanas en consulta. Y lo entiendo — así funciona el cuerpo con casi todo.</p><p>Pero la salud de tus senos es diferente. Lo que más nos preocupa como médicas muchas veces no duele, no se mueve y no avisa. Se detecta con un estudio de imagen, no esperando una señal. Por eso el chequeo empieza antes de que haya síntomas — para confirmar que todo va bien, y para actuar a tiempo si hay algo.</p><p>No es miedo. Es cuidado. Y hay una diferencia enorme entre las dos. ¿Cuándo fue tu último chequeo? Si tienes que pensarlo, este es tu recordatorio.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #autocuidado #prevención #chequeo #bienestarfemenino #mujeres #Barquisimeto</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel4">
+    <div class="fhead" style="background:#2E4A3D">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #04 · Escena</div>
+          <h2>Escena: '¿Me voy a quedar sin mi pecho?' — cirugía conservadora y esperanza realista</h2>
+          <div class="intern">Tema interno: Yuli responde en consulta la pregunta más temida, valida el miedo y explica el enfoque conservador actual. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 2</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Cuando una paciente me pregunta '¿me voy a quedar sin mi pecho?', lo primero que hago es tomarle la mano.»</div>
+          <div class="note">⤷ Acentúa <b>“tomarle la mano”</b>. Tono suave y serio al mismo tiempo. Gesto con la mano hacia el frente como si estuviera en consulta. Pausa después de 'tomarle la mano' — dejar que eso respire.</div>
+          <div class="screen">📺 Texto en pantalla: <b>La pregunta que más me rompe el corazón 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Ese miedo es completamente válido. Y no te voy a decir que no, que tranquila, que todo está bien — porque todavía no lo sé. Lo que sí te puedo decir es que <mark>no estás sola en esto</mark>.»</span><span class="dir">Voz cálida, directa. Sin prisa. Como hablando realmente con una paciente frente a ella.</span></li><li><span class="says">«Hoy la medicina ha cambiado muchísimo. Cuando aplica clínicamente, el objetivo es <mark>conservar todo lo que se pueda</mark>. Hay técnicas, hay opciones, hay un equipo trabajando contigo.»</span><span class="dir">Tono más pedagógico aquí, seguro. Levantar la mirada al decir 'hay un equipo'.</span></li><li><span class="says">«Ahora bien — y esto es importante — cada caso es único. Lo que le pasó a tu vecina, a tu prima, no es lo que te va a pasar a ti. Por eso <mark>necesito conocer tu caso</mark> antes de darte una respuesta real.»</span><span class="dir">Énfasis suave pero claro en 'tu caso'. Gesto de señalar gentilmente hacia la cámara al decir 'a ti'.</span></li><li><span class="says">«Lo que sí puedo prometerte es esto: vamos a <mark>buscar la mejor opción para ti</mark>. Y vamos a hacer ese camino juntas.»</span><span class="dir">Cierre con tono firme y cálido. Sonrisa real, no forzada. Mirada directa.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Tienes preguntas que todavía no te has atrevido a hacer? Escríbeme. Para eso estoy.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">mama</td><td class="arrow">→</td><td class="yes">pecho / senos / busto</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">el tema serio / lo que le preocupa</td></tr><tr><td class="no">mastectomía</td><td class="arrow">→</td><td class="yes">una cirugía mayor / perder el busto</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Hook en pantalla: 'La pregunta que más me rompe el corazón 💗' — tipografía suave, fondo claro.</li><li class="warn">Texto en pantalla: usar 'senos' o 'busto' — revisar con criterio Meta-safe que no quede ninguna palabra roja.</li><li>Plano cercano (busto para arriba) durante todo el reel — se siente consulta real, no producción fría.</li><li class="warn">Sin imágenes médicas: ni cirugías, ni ecografías, ni fotos de procedimientos.</li><li>Subtítulos en todo el video — especialmente importante aquí porque la emoción se puede perder sin audio.</li><li>Al cierre: nombre completo + especialidad en pantalla antes del fade. Tono visual cálido, no clínico.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>"¿Me voy a quedar sin mi pecho?" Es la pregunta que más escucho. Y la que más me llega.</p><p>No te voy a decir 'tranquila' antes de conocer tu caso — eso no sería honesto. Pero sí te puedo decir esto: hoy la medicina ha avanzado muchísimo. Cuando aplica clínicamente, el objetivo es conservar todo lo que se pueda. Hay opciones, hay técnicas, hay un equipo completo trabajando contigo. Y cada caso — el tuyo — es único.</p><p>Lo que me preocupa no es la pregunta en sí. Lo que me preocupa es la mujer que no se atreve a hacerla. Porque esa pregunta merece una respuesta real, no un 'no te preocupes' al aire. Ven y hablamos. Cada caso es diferente, y tú mereces saber cuál es el tuyo.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #bienestarfemenino #autocuidado #mujeres #prevención #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel5">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #05 · Mito</div>
+          <h2>Mito: 'lo que ninguna mujer quiere oír' equivale a muerte</h2>
+          <div class="intern">Tema interno: Desmonta la creencia de que el diagnóstico serio es sinónimo de muerte; habla de sobrevida realista cuando se detecta a tiempo. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 3</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿Tienes esta idea metida en la cabeza? Que si escuchas eso que ninguna quiere oír, es el final. Hablemos de números reales.»</div>
+          <div class="note">⤷ Acentúa <b>“números reales”</b>. Tono directo pero sin drama. Mirada fija a cámara al decir 'números reales'. No amenazante — como la amiga médica que te dice la verdad.</div>
+          <div class="screen">📺 Texto en pantalla: <b>Lo que nadie te está diciendo sobre 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Entiendo por qué piensas así. Es lo que hemos visto crecer: una historia triste en la novela, una familiar que sufrió mucho. <mark>El miedo tiene historia</mark>, y tiene sentido.»</span><span class="dir">Tono empático, asintiendo. No minimizar el miedo — validarlo primero.</span></li><li><span class="says">«Pero los números de hoy cuentan otra historia. Cuando se encuentra a tiempo, <mark>las posibilidades cambian enormemente</mark>. Y eso no es cuento — es lo que vemos en consulta, en hospitales, en datos reales.»</span><span class="dir">Cambio de tono: más firme, segura. Pedagógica pero accesible. Gesto con la mano al decir 'datos reales'.</span></li><li><span class="says">«No te voy a decir que todo siempre va a salir perfecto — no sería honesta. Pero sí te digo que <mark>hablar de esto a tiempo cambia las opciones</mark> que tienes sobre la mesa.»</span><span class="dir">Pausa después de 'honesta'. Tono serio, cálido. No catastrófico ni triunfalista.</span></li><li><span class="says">«El problema real no es el diagnóstico. El problema real es <mark>llegar cuando ya no hay mucho que hacer</mark>. Y eso sí lo podemos evitar.»</span><span class="dir">Cierre con convicción. Mirada directa. No terminar triste — terminar con fuerza y esperanza realista.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«El chequeo no es para buscar malas noticias. Es para tener opciones. ¿Agendamos?»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que ninguna quiere oír / el tema serio / 🎀</td></tr><tr><td class="no">mortalidad</td><td class="arrow">→</td><td class="yes">llegar tarde / cuando ya no hay mucho que hacer</td></tr><tr><td class="no">cura/curamos</td><td class="arrow">→</td><td class="yes">las posibilidades cambian enormemente</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Hook en pantalla: 'Lo que nadie te está diciendo sobre 🎀' — el emoji reemplaza la palabra prohibida, es intencional.</li><li class="warn">Revisar TODO el texto en pantalla: cero menciones de 'cáncer', 'mortalidad', 'mama' — el emoji 🎀 es el sustituto visual autorizado.</li><li>Transición visual clara entre el bloque de 'validar el miedo' y el bloque de 'la realidad con datos' — cambio de plano o corte limpio.</li><li class="warn">Sin imágenes médicas reales, ni gráficos con palabras prohibidas, ni fotos de pacientes.</li><li>Subtítulos activos durante todo el video — esencial para que el mensaje llegue aunque vean sin audio.</li><li>Cierre con nombre + especialidad + clínica en pantalla antes del fade.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Muchas mujeres tienen esta idea: que si escuchan ese diagnóstico que nadie quiere oír 🎀, es el fin. Y entiendo de dónde viene ese miedo — lo hemos visto en historias que duelen.</p><p>Pero los números de hoy cuentan otra historia. Cuando se detecta a tiempo, las posibilidades cambian de manera enorme. No te voy a prometer que todo siempre sale perfecto — eso no sería honesto. Pero sí te digo con certeza que llegar a tiempo hace una diferencia real en las opciones que tienes.</p><p>El problema no es el diagnóstico. El problema es llegar tarde. Y eso — eso sí lo podemos trabajar juntas. El chequeo no es para buscar miedo. Es para tener opciones.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #autocuidado #bienestarfemenino #chequeo #mujeres #Barquisimeto</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel6">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #06 · Mito</div>
+          <h2>Mito: si me duele, es algo malo</h2>
+          <div class="intern">Tema interno: El dolor en los senos casi nunca indica lo que se teme; explica cuándo sí conviene consultar. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 3</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«El dolor no siempre significa lo que crees. Y este mito le genera ansiedad innecesaria a muchísimas mujeres.»</div>
+          <div class="note">⤷ Acentúa <b>“ansiedad innecesaria”</b>. Tono calmado, tranquilizador. No suena a regaño — suena a alivio. Leve sonrisa al decir 'lo que crees'.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Te duele? Respira. Te explico 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Mira, entiendo el susto. Sientes una molestia en el busto y lo primero que piensas es en lo peor. Es normal — <mark>el miedo llega primero que la información</mark>.»</span><span class="dir">Tono comprensivo, cálido. Nada de 'no te preocupes' vacío — validar el susto primero.</span></li><li><span class="says">«Pero te cuento algo que a mis pacientes siempre les da alivio: en la gran mayoría de los casos, el dolor <mark>no está relacionado</mark> con lo que más se teme. Casi siempre es hormonal, muscular, o simplemente el cuerpo hablando.»</span><span class="dir">Tono pedagógico, seguro. Dejar que 'no está relacionado' aterrice antes de seguir.</span></li><li><span class="says">«Ahora bien — y esto es importante — hay momentos en los que sí conviene consultar: cuando el dolor es <mark>siempre en el mismo punto exacto</mark>, cuando viene acompañado de una pelotica o cambio en la piel, o cuando llevas semanas con eso y no cede.»</span><span class="dir">Subir levemente el tono aquí para señalar las excepciones. Contar con los dedos si ayuda a claridad visual.</span></li><li><span class="says">«¿Sientes dolor y no sabes si es algo o no? <mark>Ven que te explico</mark>. Para eso estoy — para que no te quedes con la duda.»</span><span class="dir">Cierre cálido, directo. Sonrisa genuina. Tono de invitación, no de alarma.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Una consulta a tiempo es mil veces mejor que semanas de ansiedad. Escríbeme.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que más se teme / lo peor</td></tr><tr><td class="no">tumor</td><td class="arrow">→</td><td class="yes">pelotica / algo extraño / nódulo</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">busto / senos</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Hook en pantalla: '¿Te duele? Respira. Te explico 💗' — tipografía grande, clara, fondo limpio.</li><li class="warn">Texto en pantalla: nunca 'mama', 'cáncer' ni 'tumor' — usar 'busto', 'lo que más se teme', 'pelotica' según contexto.</li><li>Plano medio-cercano durante todo el reel — que se vea el lenguaje corporal de Yuli, muy importante en este tema.</li><li class="warn">Sin imágenes médicas reales ni simulaciones de autoexamen — es contenido sensible para Meta.</li><li>En el paso 3 (señales de alerta), usar texto en pantalla con los 3 puntos listados claramente — ayuda a retención y a ver sin audio.</li><li>Cierre con nombre + especialidad + 'Clínica de Mamas · Barquisimeto' en pantalla fija 3 segundos antes del fade.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Sientes una molestia en el busto y ya se te fue la mente a lo peor. Lo veo todo el tiempo. Y entiendo perfectamente por qué.</p><p>Pero aquí va algo que le da alivio a la mayoría de mis pacientes: en la gran mayoría de los casos, ese dolor no tiene nada que ver con lo que más se teme. Suele ser hormonal, muscular, o simplemente el cuerpo haciendo lo suyo. Ahora bien — hay señales que sí merecen una revisión: dolor siempre en el mismo punto exacto, si viene acompañado de una pelotica o cambio en la piel, o si llevas semanas con eso sin que mejore.</p><p>No estoy diciendo 'ignóralo todo'. Estoy diciendo: no te generes semanas de ansiedad cuando una conversación conmigo puede aclararte el panorama completo. ¿Tienes dudas? Ven que te explico. Para eso estoy.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #autocuidado #bienestarfemenino #mujeres #prevención #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel7">
+    <div class="fhead" style="background:#B0892F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #07 · Reposición</div>
+          <h2>Ginecóloga vs Mastóloga: roles claros</h2>
+          <div class="intern">Tema interno: La ginecóloga es el primer punto de contacto pero los protocolos especializados del pecho los maneja la mastóloga; pídele derivación. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 4</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Tu ginecóloga es tu primer punto. Pero hay algo que conviene que sepas.»</div>
+          <div class="note">⤷ Acentúa <b>“primer punto”</b>. Mirada directa a cámara, tono sereno y respetuoso, leve pausa antes de 'pero'.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Sabes cuándo pedir el paso siguiente? 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Tu ginecóloga hace un trabajo <mark>fundamental</mark>. Ella es quien te conoce, te cuida, te hace seguimiento general. No estoy hablando de reemplazarla.»</span><span class="dir">Tono afirmativo, mano en el pecho al decir 'te cuida'. Pausa breve antes del siguiente punto.</span></li><li><span class="says">«Pero cuando se trata de los <mark>protocolos específicos del pecho</mark> — los estudios de imagen, interpretar un nódulo, decidir si hace falta una muestra — eso es el terreno de la mastóloga. Es nuestra especialidad.»</span><span class="dir">Señala con el índice hacia arriba al decir 'protocolos específicos', voz más firme pero sin alarmismo.</span></li><li><span class="says">«La buena noticia: <mark>no tienes que elegir una o la otra</mark>. Lo ideal es que trabajen juntas. Pídele a tu ginecóloga que te diga a qué mastóloga te puede derivar. Esa pregunta es completamente válida.»</span><span class="dir">Sonrisa tranquilizadora. Énfasis suave en 'completamente válida', como dándole permiso a la paciente.</span></li><li><span class="says">«Si tienes antecedentes familiares, si te encontraste algo, o si simplemente quieres una <mark>evaluación especializada del pecho</mark>, agenda tu cita directamente. Ese paso no tiene que esperar.»</span><span class="dir">Mirada al lente, tono cálido pero directo. Cierre con un asentimiento.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Tienes dudas sobre cuándo acudir a una mastóloga? Escríbeme, con gusto te oriento.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">pecho / senos</td></tr><tr><td class="no">tumor</td><td class="arrow">→</td><td class="yes">nódulo / algo que llama la atención</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Texto en pantalla al inicio: '¿Ginecóloga o mastóloga?' — letras blancas sobre fondo neutro.</li><li>Al mencionar 'protocolos específicos del pecho': texto secundario '→ eso lo maneja la mastóloga'.</li><li>Clip de Yuli en consulta o pasillo clínico; NO imágenes de exámenes médicos reales.</li><li class="warn">Revisar TODO el texto en pantalla: cero palabras rojas ('mama', 'cáncer', 'mamografía').</li><li class="warn">No usar imágenes de estudios, placas ni equipos médicos — solo Yuli hablando.</li><li>Cierre con nombre de la clínica + ícono 🎀 + 'Escríbeme' visible al menos 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Tu ginecóloga es aliada, no competencia. Ella es tu primer punto de contacto y hace un trabajo esencial en tu salud femenina. 💗</p><p>Pero cuando se trata de los protocolos especializados del pecho — estudios de imagen, interpretación de nódulos, decisión sobre muestras — eso es territorio de la mastóloga. No es lo mismo, y conviene saberlo.</p><p>Mi consejo: pídele a tu ginecóloga que te dé el nombre de una mastóloga de confianza. Trabajar en equipo es lo que hace la diferencia. Si prefieres, también puedes escribirme directamente y aquí te oriento, sin compromiso.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #bienestarfemenino #mujeres #autocuidado #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel8">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #08 · Mito</div>
+          <h2>Mito: la biopsia 'riega' lo malo</h2>
+          <div class="intern">Tema interno: Desmitificar la creencia de que tomar una muestra de tejido dispersa o empeora la enfermedad. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 4</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Un mito viejísimo que sigue asustando a muchas mujeres, y hoy lo vamos a hablar de frente.»</div>
+          <div class="note">⤷ Acentúa <b>“viejísimo”</b>. Tono firme pero amable. Leve sacudida de cabeza al decir 'viejísimo', como quien reconoce algo que ya es hora de aclarar.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Escuchaste que 'eso lo mueve a otros lados'? ⚠️</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Entiendo por qué te da miedo. Alguien te lo dijo con buena intención — una tía, una vecina, quizás alguien que lo vivió de cerca — y ese miedo se quedó. <mark>Eso tiene sentido.</mark>»</span><span class="dir">Voz empática, sin condescendencia. Valida el origen del mito antes de desarmarlo.</span></li><li><span class="says">«Pero la realidad, respaldada por <mark>décadas de evidencia médica</mark>, es esta: tomar una muestra de tejido para examinarlo de cerca es un procedimiento de rutina. No mueve, no dispersa, no empeora. Es una herramienta <mark>diagnóstica</mark>, no un riesgo.»</span><span class="dir">Tono más firme al decir 'décadas de evidencia'. Pausa después de 'no empeora' para que aterrice.</span></li><li><span class="says">«De hecho, sin ese estudio, no puedo saber exactamente <mark>qué estamos viendo</mark>. Y sin saber eso, no puedo darte el plan correcto. Es como querer tratar algo sin saber qué es.»</span><span class="dir">Gesto de manos abiertas al decir 'qué estamos viendo'. Tono didáctico, cercano.</span></li><li><span class="says">«Si te lo indiqué, es porque <mark>necesito esa información para cuidarte bien</mark>. Y vamos a hacerlo juntas, con calma, en el momento adecuado.»</span><span class="dir">Mirada directa, tono cálido y firme. Cierre con una sonrisa tranquilizadora.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Tienes dudas sobre algún estudio que te indicaron? Escríbeme antes de decidir no hacerlo.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">biopsia</td><td class="arrow">→</td><td class="yes">tomar una muestra / examinar de cerca / estudio de tejido</td></tr><tr><td class="no">metástasis / riega</td><td class="arrow">→</td><td class="yes">se mueve a otros lados / dispersa</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que ninguna mujer quiere oír / 🎀</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Texto en pantalla al inicio: '¿Verdad o mito?' con tipografía de alerta, luego la frase del mito tachada.</li><li>Al decir 'décadas de evidencia médica': sello visual tipo '✓ Basado en evidencia' discreto en esquina.</li><li class="warn">Cero imágenes de agujas, procedimientos ni equipos médicos reales — solo Yuli en cámara.</li><li class="warn">Revisar todo texto en pantalla: no escribir 'biopsia', 'metástasis' ni 'cáncer' — usar reemplazos del guion.</li><li>Transición visual entre 'mito' (texto tachado, rojo suave) y 'realidad' (texto verde o blanco, limpio).</li><li>Cierre con nombre de la clínica + emoji 🎀 + invitación a escribir, al menos 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Un mito que lleva décadas circulando: que hacerle un estudio a algo extraño en el pecho lo 'riega' o lo empeora. Lo entiendo — viene de personas que lo dijeron con amor. Pero es hora de aclararlo. 🎀</p><p>Examinar de cerca una muestra de tejido es un procedimiento de rutina médica. No dispersa, no mueve, no agrava. Al contrario: sin ese estudio, yo no puedo saber qué estamos viendo — y sin saberlo, no puedo darte el plan correcto.</p><p>Si te lo indiqué, es porque necesito esa información para acompañarte bien. Vamos a hacerlo juntas, con calma. Pero primero, si tienes dudas: escríbeme. Prefiero que preguntes a que el miedo te detenga.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #autocuidado #prevención #bienestarfemenino #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel9">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #09 · Mito</div>
+          <h2>Mito: pierdo el pecho completo, sí o sí</h2>
+          <div class="intern">Tema interno: Desmentir que toda intervención en el pecho implica pérdida total; hoy existen opciones de preservación según cada caso. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 5</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Hoy podemos preservar más de lo que crees. Y eso cambia todo.»</div>
+          <div class="note">⤷ Acentúa <b>“preservar”</b>. Tono de esperanza realista, no eufórico. Pequeña pausa antes de 'y eso cambia todo', dejando que la frase respire.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Escuchaste que sí o sí se pierde todo? 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Veo por qué ese miedo existe. Por años, en muchos casos, la respuesta fue radical. Y hay mujeres cercanas a ti que lo vivieron así. Ese miedo tiene raíces <mark>reales en la historia</mark>.»</span><span class="dir">Tono comprensivo, sin minimizar. Asiente levemente mientras valida el origen del temor.</span></li><li><span class="says">«Pero la medicina de hoy no es la de hace veinte años. Hoy, en <mark>muchos casos</mark>, existe lo que llamamos cirugía conservadora. Se puede tratar lo que hay que tratar preservando el pecho — o buena parte de él.»</span><span class="dir">Voz más firme al decir 'no es la de hace veinte años'. Pausa breve antes de 'cirugía conservadora'.</span></li><li><span class="says">«¿Aplica en todos los casos? No. Depende del tamaño del nódulo, de su ubicación, de tus características, de en qué momento se detecta. <mark>Cada caso es único.</mark> Pero la opción existe, y se evalúa.»</span><span class="dir">Tono honesto, directo. Al decir 'cada caso es único', mirar al lente con firmeza.</span></li><li><span class="says">«Por eso el <mark>chequeo a tiempo</mark> no es solo para detectar algo — es para que, si aparece, tengamos más opciones sobre la mesa. Eso sí puedo decírtelo con certeza.»</span><span class="dir">Cierre cálido pero sólido. Ligero asentimiento al final como remate de autoridad.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Tienes dudas sobre lo que implica un tratamiento? Escríbeme. Te explico según tu caso.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer de mama</td><td class="arrow">→</td><td class="yes">lo que ninguna quiere oír / 🎀 / el tema serio</td></tr><tr><td class="no">mastectomía</td><td class="arrow">→</td><td class="yes">la intervención / preservar / cirugía conservadora</td></tr><tr><td class="no">tumor</td><td class="arrow">→</td><td class="yes">nódulo / lo que hay que tratar / algo extraño</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Texto en pantalla al inicio con el mito escrito — luego una X grande o tachado al girar la escena.</li><li>Al mencionar 'cirugía conservadora': texto secundario discreto '→ hoy es una opción real en muchos casos'.</li><li class="warn">Revisar todo texto en pantalla: no escribir 'mama', 'mastectomía', 'cáncer' ni 'tumor'.</li><li class="warn">Evitar imágenes de cirugías, equipos médicos o ilustraciones anatómicas — solo Yuli en cámara.</li><li>Transición visual del 'antes' (tipografía oscura, mito) al 'hoy' (tipografía clara, esperanza).</li><li>Cierre con nombre de la clínica + 🎀 + 'Escríbeme' visible al menos 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Ese miedo que muchas cargan — 'si pasa algo, lo pierdo todo' — lo entiendo. Viene de historias reales, de familiares que lo vivieron. No es un miedo sin base. 🎀</p><p>Pero la medicina de hoy no es la de hace veinte años. Hoy existe la cirugía conservadora: en muchos casos, se puede tratar lo que hay que tratar preservando el pecho o gran parte de él. ¿En todos los casos? No. Depende de ti, de tu caso, del momento en que se detecta.</p><p>Y ahí está la clave: el chequeo a tiempo no es solo para saber si hay algo — es para que, si hay algo, tengamos más opciones sobre la mesa. Eso cambia todo. Si tienes dudas sobre lo que implica un tratamiento, escríbeme. Te explico según tu situación.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #bienestarfemenino #autocuidado #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel10">
+    <div class="fhead" style="background:#2E4A3D">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #10 · Escena</div>
+          <h2>Escena: '¿Me toca el tratamiento fuerte?'</h2>
+          <div class="intern">Tema interno: Yuli responde como en consulta la pregunta más temida: que el tratamiento por la vena no es automático ni universal, es una opción entre varias según cada caso. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 5</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Cuando una paciente me pregunta '¿me toca el tratamiento por la vena?', esto es lo que le digo.»</div>
+          <div class="note">⤷ Acentúa <b>“tratamiento por la vena”</b>. Tono directo pero muy cálido. Al citar la pregunta de la paciente, bajar un poco la voz como recreando el momento íntimo de consulta.</div>
+          <div class="screen">📺 Texto en pantalla: <b>La pregunta que más me hacen 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Lo primero que hago es respirar con ella. Porque esa pregunta llega cargada de miedo — y ese miedo <mark>es válido y merece respeto</mark>.»</span><span class="dir">Pausa breve, gesto suave de manos abiertas. Tono muy empático.</span></li><li><span class="says">«Y luego le digo: <mark>no todas lo necesitan</mark>. El tratamiento por la vena es una herramienta — una opción entre varias — y si hace parte de tu plan, es porque es la más adecuada para tu caso específico. No es automático.»</span><span class="dir">Énfasis claro en 'no todas lo necesitan'. Voz firme pero tranquilizadora. Gesto de mano como enumerando opciones.</span></li><li><span class="says">«Hay casos donde el camino es otro completamente. Hay casos donde se combina con otras cosas. Y hay casos donde sí, hace falta — y cuando hace falta, tiene una razón <mark>muy clara</mark>, y te la voy a explicar hasta que la entiendas.»</span><span class="dir">Tono honesto, sin suavizar en exceso. Al decir 'te la voy a explicar', mirar directamente al lente.</span></li><li><span class="says">«Mi trabajo no es darte una respuesta genérica. Es sentarme contigo, revisar tu caso, y decirte <mark>exactamente qué tienes delante</mark>. Con calma. Con toda la información. <mark>No estás sola</mark> en esto.»</span><span class="dir">Cierre cálido, voz baja y sólida. 'No estás sola' se dice despacio, con convicción.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Cada caso es único. Ven y hablamos — aquí te explico lo que te corresponde a ti.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">quimioterapia</td><td class="arrow">→</td><td class="yes">tratamiento por la vena / el tratamiento fuerte</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">tu caso / lo que tienes delante / 🎀</td></tr><tr><td class="no">mama</td><td class="arrow">→</td><td class="yes">pecho / senos / 🎀</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Comenzar con encuadre íntimo — Yuli como si estuviera sentada frente a la paciente, no en modo 'reel corporativo'.</li><li>Al decir 'no todas lo necesitan': texto en pantalla grande, blanco sobre fondo oscuro, como subtítulo de impacto.</li><li class="warn">Todo texto en pantalla: cero 'quimio', 'quimioterapia', 'cáncer', 'mama' — usar solo los reemplazos del guion.</li><li class="warn">Sin imágenes de sueros, agujas, hospitales ni equipos médicos — solo Yuli hablando a cámara.</li><li>Música de fondo muy suave, casi imperceptible — esta escena necesita silencios que respiren.</li><li>Cierre con nombre de la clínica + 💗 + 'Ven y hablamos' visible al menos 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Una de las preguntas que más recibo en consulta: '¿A mí me toca el tratamiento por la vena?' La hacen con la voz entre cortada, y lo entiendo completamente. 💗</p><p>Lo que le digo a cada paciente: no es automático. No todas lo necesitan. Es una herramienta — una opción entre varias — y si forma parte de tu plan, es porque tu caso específico lo indica. Cuando hace falta, tiene una razón muy clara, y te la explico hasta que la entiendas.</p><p>Mi trabajo no es darte una respuesta genérica. Es revisar tu caso contigo y decirte exactamente qué tienes delante. Con calma, con toda la información, sin apuros. No estás sola en esto. Si tienes esa pregunta dando vueltas, ven y hablamos.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #bienestarfemenino #autocuidado #prevención #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel11">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #11 · Mito</div>
+          <h2>Mito: todas empiezan a los 40 / cada 2 años</h2>
+          <div class="intern">Tema interno: Desmentir que existe una sola edad de inicio y un intervalo único para todos; cuándo empezar depende de la historia y los factores de cada mujer. · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 6</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿A qué edad empezar el chequeo? La respuesta depende de ti. No de un número genérico.»</div>
+          <div class="note">⤷ Acentúa <b>“depende de ti”</b>. Tono seguro y cercano. Al decir 'depende de ti', señalar suavemente hacia la cámara como apuntando a quien escucha.</div>
+          <div class="screen">📺 Texto en pantalla: <b>¿Te dijeron 'a los 40 y ya'? 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Veo por qué ese mensaje se repite tanto. Es fácil de recordar, fácil de decir, fácil de campañizar. Y para <mark>muchas mujeres sin factores de riesgo</mark>, ese rango tiene sentido como punto de referencia.»</span><span class="dir">Tono comprensivo, sin sarcasmo. Validar el origen de la recomendación antes de matizarla.</span></li><li><span class="says">«Pero hay mujeres que deben empezar <mark>antes</mark>. Si tienes una familiar cercana — mamá, hermana — que tuvo un tema serio en el pecho, tu punto de partida puede ser diez años antes de la edad en que a ella le ocurrió. Eso cambia completamente el mapa.»</span><span class="dir">Voz más firme al decir 'antes'. Pausa clara después de 'diez años antes'.</span></li><li><span class="says">«Y también hay factores como <mark>tejido denso</mark>, antecedentes personales, o ciertos rasgos que hacen que la frecuencia y el tipo de chequeo sea diferente. No es lo mismo para todas.»</span><span class="dir">Tono didáctico, seguro. Listar con dedos discretamente 'tejido denso, antecedentes, rasgos'.</span></li><li><span class="says">«Por eso en la primera consulta, una de las primeras cosas que hago es construir <mark>tu historia</mark>. Porque tu chequeo ideal lo definimos juntas — no lo define un número en un afiche.»</span><span class="dir">Cierre cálido y firme. Sonrisa al final, tono de equipo: 'juntas'.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Sabes si tu punto de partida es el de todas? Ven a consulta y lo revisamos juntas.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer de mama</td><td class="arrow">→</td><td class="yes">un tema serio en el pecho / 🎀</td></tr><tr><td class="no">mamografía</td><td class="arrow">→</td><td class="yes">chequeo / ese estudio / estudio de imagen / MMG</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">pecho / senos</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Texto en pantalla al inicio con '¿A los 40 y ya?' — luego transición a '¿Pero y si tu historia es diferente?'.</li><li>Al decir 'diez años antes': resaltar con texto secundario animado ese dato clave.</li><li class="warn">Revisar todo texto en pantalla: cero 'mamografía', 'cáncer', 'mama' — usar siempre los reemplazos.</li><li class="warn">Sin imágenes de placas, equipos de imagen ni ambientes hospitalarios — solo Yuli hablando.</li><li>Grafismo simple de 'tu historia' vs 'un número genérico' — puede ser texto animado, no hace falta ilustración médica.</li><li>Cierre con nombre de la clínica + 🎀 + 'Reserva tu consulta' visible al menos 3 segundos.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Te dijeron 'a los 40 y listo, MMG cada 2 años' — y ese mensaje tiene su razón de ser. Para muchas mujeres sin factores adicionales, ese rango es un buen punto de partida. Pero no aplica igual para todas. 🎀</p><p>Si tienes una familiar cercana que tuvo un tema serio en el pecho, tu chequeo puede y debe empezar antes. Si tienes tejido denso o ciertos antecedentes, la frecuencia y el tipo de estudio puede ser diferente. Tu historia importa, y cambia el mapa.</p><p>En la primera consulta, lo primero que hacemos es construir esa historia juntas. Tu punto de partida lo definimos tú y yo — no un número en un afiche. ¿Sabes si el tuyo es el de todas? Ven y lo revisamos.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #autocuidado #bienestarfemenino #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel12">
+    <div class="fhead" style="background:#2E4A3D">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #12 · Escena</div>
+          <h2>¿Me puedo curar? — respuesta con esperanza realista</h2>
+          <div class="intern">Tema interno: Yuli responde la pregunta más difícil de la consulta con esperanza en modal, validación emocional y anclaje de pasos · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 6</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Cuando una paciente me mira a los ojos y me pregunta: '¿me puedo curar?'… mira, ven que te explico cómo respondo eso.»</div>
+          <div class="note">⤷ Acentúa <b>“curar”</b>. Pausa de medio segundo después de 'curar'. Mirada directa, sin sonrisa forzada — seria pero cálida. Inclinar levemente la cabeza.</div>
+          <div class="screen">📺 Texto en pantalla: <b>La pregunta más difícil de la consulta 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Lo primero que hago es decirle: 'si quieres llorar, <mark>adelante</mark> — es totalmente <mark>válido</mark>'. Esa pregunta carga mucho peso, y lo entiendo.»</span><span class="dir">Voz suave, ritmo lento. Asentir con la cabeza mientras habla. Mirada cálida, como si le hablara a alguien sentada al frente.</span></li><li><span class="says">«Y después le digo: <mark>sí, se puede curar</mark>. No te lo digo para darte un beso y despedirte — te lo digo porque es real. Pero para lograrlo hay que hacer algunas cosas, es cierto.»</span><span class="dir">Subir levemente la energía en 'sí, se puede curar'. Bajarla de nuevo en 'hay que hacer algunas cosas' — honesta, no alarmante.</span></li><li><span class="says">«El camino tiene esfuerzo. Hay visitas, hay estudios, hay días difíciles. Pero <mark>no lo vas a caminar sola</mark> — tienes un equipo, y yo soy parte de él.»</span><span class="dir">Señalarse el pecho al decir 'yo soy parte de él'. Tono firme pero protector.</span></li><li><span class="says">«Cada caso es único, y por eso necesito conocer el <mark>tuyo</mark> antes de decirte exactamente qué viene. Ven, hablamos, y vamos a trazar el camino <mark>juntas</mark>.»</span><span class="dir">Sonrisa contenida al final. Gesto con las manos como invitando a acercarse.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Si tienes esa pregunta rondándote, no la cargues sola — escríbeme y agendamos tu consulta.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">te curo</td><td class="arrow">→</td><td class="yes">se puede curar</td></tr><tr><td class="no">garantizamos</td><td class="arrow">→</td><td class="yes">vamos a hacer todo lo posible</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">el tema serio / lo que ninguna mujer quiere oír</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Plano medio-cerrado, fondo neutro de clínica. Iluminación cálida, no clínica-fría.</li><li>Subtítulos en pantalla todo el tiempo — fuente limpia, color blanco con sombra suave.</li><li class="warn">Ningún texto en pantalla debe decir 'curar', 'cáncer', 'tumor' ni 'quimio' — usar únicamente los reemplazos del guion.</li><li>Música de fondo instrumental muy baja, tono esperanzador (no dramático). Bajar a cero en los momentos de silencio.</li><li class="warn">No insertar imágenes médicas reales, ecografías ni placas — solo la Dra en cámara.</li><li>Corte seco entre paso 2 y paso 3 para dar peso a la pausa — no transición con efecto.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Hay una pregunta que me detiene cada vez que la escucho: '¿me puedo curar?' 💗</p><p>Y mi respuesta siempre empieza igual: primero, si quieres llorar, adelante — es válido. Después: sí, se puede curar. No como frase de consuelo, sino porque es real. El camino tiene esfuerzo, no te voy a mentir. Pero no lo vas a caminar sola.</p><p>Cada caso es distinto, y por eso necesito conocer el tuyo. Antes de sacar conclusiones, necesitamos hablar, revisar, y trazar el plan que te corresponde a ti.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #bienestarfemenino #prevención #autocuidado #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel13">
+    <div class="fhead" style="background:#B0892F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #13 · Reposición</div>
+          <h2>Reposición del consejo 'tócate para que no te toque'</h2>
+          <div class="intern">Tema interno: La intención del consejo popular es buena, pero esperar a sentir algo significa llegar tarde; la pesquisa empieza antes de la primera molestia · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 7</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿Cuántas veces escuchaste 'tócate para que no te toque'? Mira, la intención es buenísima — pero hay algo ahí que me preocupa.»</div>
+          <div class="note">⤷ Acentúa <b>“preocupa”</b>. Comenzar con tono cercano y casi cómplice — como hablando con una amiga. Pausa breve antes de 'pero hay algo ahí que me preocupa'. Levantar una ceja.</div>
+          <div class="screen">📺 Texto en pantalla: <b>Te han repetido esto mil veces… ⚠️</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Entiendo de dónde viene ese consejo. Viene del amor, del 'cuídate, mujer'. Y eso es <mark>hermoso</mark>. No lo estoy descartando.»</span><span class="dir">Tono empático, validador. Gesto con la mano como reconociendo algo valioso.</span></li><li><span class="says">«El problema es que cuando <mark>tú sientes algo</mark> — un bulto, una molestia — a veces ese proceso ya lleva un tiempo caminando. El autoexamen es útil, sí, pero <mark>no es suficiente por sí solo</mark>.»</span><span class="dir">Bajar el ritmo al llegar a 'ya lleva un tiempo caminando'. Que el peso de esa frase se sienta.</span></li><li><span class="says">«La <mark>pesquisa</mark> empieza antes de que sientas algo. Un estudio de imagen bien indicado según tu edad y tu historia puede detectar cosas que <mark>tus manos no van a encontrar</mark> todavía.»</span><span class="dir">Tono de Sage — rigurosa, no alarmante. Mirada directa. Hablar despacio en esta parte.</span></li><li><span class="says">«No esperes la molestia para empezar. La calma viene de <mark>saber</mark>, no de esperar. ¿Cuándo fue tu último chequeo?»</span><span class="dir">Cerrar con pregunta directa al lente, con media sonrisa. Naturalidad total.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Si no recuerdas cuándo fue tu último chequeo, esa es tu señal. Escríbeme y lo agendamos.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">mamografía</td><td class="arrow">→</td><td class="yes">estudio de imagen / MMG / ese examen</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">ese proceso / algo en camino</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">pecho / senos / 🎀</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Plano medio, fondo clínica. Dra con actitud de amiga sabia — no de profesora regañando.</li><li>Texto en pantalla al inicio: '¿Cuántas veces escuchaste esto?' seguido de la frase popular entre comillas, fuente llamativa.</li><li class="warn">El texto en pantalla NO debe decir 'mamografía', 'cáncer' ni 'mama' — usar 'estudio de imagen', 'chequeo', '🎀'.</li><li>Música leve que sube un poco en el paso 3 (el dato de autoridad) y baja al cierre.</li><li class="warn">No usar imágenes médicas reales. Pueden usarse ilustraciones minimalistas de un calendario o un ícono de lupa.</li><li>Subtítulos todo el tiempo. Resaltar en color diferente la frase 'La pesquisa empieza antes de que sientas algo'.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>'Tócate para que no te toque' — lo has escuchado toda la vida, y quien te lo dijo lo hizo con amor. Eso es real. 💗</p><p>Pero hay algo que como mastóloga necesito contarte: cuando tú percibes algo con tus manos, a veces ese proceso ya lleva un tiempo andando. El autoexamen es un hábito valioso — y no reemplaza el chequeo periódico con imagen.</p><p>La pesquisa empieza antes de la primera molestia. Un estudio de imagen bien indicado según tu edad e historia puede ver lo que tus manos todavía no sienten. La calma de verdad viene de saber, no de esperar.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #prevención #autocuidado #chequeo #bienestarfemenino #mujeres #Barquisimeto</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel14">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #14 · Mito</div>
+          <h2>Mito: con implantes no puedes hacerte estudios ni tomar muestras</h2>
+          <div class="intern">Tema interno: Las mujeres con prótesis sí pueden realizarse estudios de imagen y procedimientos; el mito las paraliza sin razón · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 7</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«Un mito que paraliza a muchas mujeres con implantes — y necesito que lo escuches hoy.»</div>
+          <div class="note">⤷ Acentúa <b>“paraliza”</b>. Directa, seria desde el primer segundo. Sin sonrisa en el hook. Mirada firme al lente. Luego suavizar en el desarrollo.</div>
+          <div class="screen">📺 Texto en pantalla: <b>Si tienes implantes, esto te lo dijeron mal ⚠️</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Entiendo por qué te lo dijeron — y entiendo por qué lo creíste. Hay mucha información circulando ahí afuera y <mark>no toda es correcta</mark>. No te voy a culpar por eso.»</span><span class="dir">Paso 1 validador, sin juicio. Tono de Caregiver. Voz cálida.</span></li><li><span class="says">«La realidad es esta: las mujeres con <mark>prótesis sí pueden</mark> hacerse estudios de imagen. Existen <mark>técnicas específicas</mark> — posiciones distintas, ajustes en el equipo — diseñadas justamente para eso.»</span><span class="dir">Paso 2 de autoridad. Subir levemente la energía. Hablar con seguridad, no con prisa.</span></li><li><span class="says">«Y si en algún momento hay que <mark>tomar una muestra</mark> de algo que encontramos, eso también se puede hacer. Con la experiencia adecuada, con el cuidado necesario. <mark>La prótesis no es un obstáculo</mark> — es solo una variable que conocemos manejar.»</span><span class="dir">Tono tranquilizador pero riguroso. Gestos abiertos con las manos al decir 'no es un obstáculo'.</span></li><li><span class="says">«No dejes que ese mito te aleje del <mark>chequeo</mark>. Tienes implantes y tienes 🎀 — los dos merecen atención.»</span><span class="dir">Cierre con media sonrisa. Tono cálido. Pausa breve antes de la última frase.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Si tienes implantes y llevas tiempo sin un chequeo por esta razón, escríbeme — aclaramos todo en consulta.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">mamografía</td><td class="arrow">→</td><td class="yes">estudios de imagen / técnicas de imagen</td></tr><tr><td class="no">biopsia</td><td class="arrow">→</td><td class="yes">tomar una muestra / examinar de cerca</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">🎀 / senos / pecho</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Hook en plano cerrado, cara completa. Muy seria al inicio — el contraste con el desarrollo cálido debe sentirse.</li><li>Texto en pantalla hook: 'Con implantes NO puedes hacerte estudios' → tachar la frase en pantalla con una línea roja al pasar al desarrollo.</li><li class="warn">Texto en pantalla NO debe decir 'mamografía', 'biopsia', 'mama' ni 'cáncer'. Usar '🎀', 'estudios de imagen', 'tomar muestra'.</li><li>Música tranquila de fondo, tono esperanzador desde el paso 2.</li><li class="warn">No insertar imágenes médicas reales ni fotos de implantes — solo Dra en cámara o ilustraciones simples.</li><li>En el paso 3, resaltar en subtítulos 'La prótesis no es un obstáculo' — fuente más grande, color de acento.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Si tienes implantes y alguien te dijo que ya no puedes hacerte estudios de imagen ni ningún procedimiento… eso no es correcto. ⚠️</p><p>Las mujeres con prótesis sí pueden realizarse estudios de imagen. Existen técnicas específicas, posiciones y ajustes pensados exactamente para esto. Y si en algún momento hay que tomar una muestra de algo que encontramos, eso también se puede hacer — con la experiencia y el cuidado adecuado.</p><p>No dejes que ese mito te quite el chequeo que mereces. Tienes implantes y tienes 🎀 — los dos merecen atención.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #autocuidado #bienestarfemenino #prevención #mujeres #chequeo #Barquisimeto</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel15">
+    <div class="fhead" style="background:#C16E4F">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #15 · Mito</div>
+          <h2>Mito: el tratamiento por la vena de hoy es igual al de hace 20 años</h2>
+          <div class="intern">Tema interno: El tratamiento por la vena ha avanzado enormemente; la imagen de hace dos décadas no representa la realidad actual, sin minimizar que sigue siendo exigente · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 8</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«El tratamiento que escuchaste de tu tía hace 20 años no es el de hoy. Y necesito que lo sepas.»</div>
+          <div class="note">⤷ Acentúa <b>“hoy”</b>. Arrancar directo, con convicción. No es agresivo — es urgente y afectuoso. Pausa después de 'hoy' antes de continuar.</div>
+          <div class="screen">📺 Texto en pantalla: <b>Lo que te contaron de 'ese tratamiento' ya no es lo mismo 💗</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Veo por qué ese miedo está ahí. Las historias que circulan en las familias son reales — lo que vivió tu tía, tu vecina, alguien cercana. Y eso deja huella. <mark>Lo entiendo, y lo respeto</mark>.»</span><span class="dir">Paso 1 validador, voz muy cálida. Hablar despacio. No minimizar el dolor ajeno.</span></li><li><span class="says">«Pero la medicina ha avanzado <mark>muchísimo</mark> en estas dos décadas. El tratamiento por la vena de hoy tiene <mark>medicamentos distintos</mark>, protocolos distintos, y formas de manejar los efectos que antes no existían.»</span><span class="dir">Paso 2 de autoridad. Subir la energía sin perder la calidez. Asentar cada punto con calma.</span></li><li><span class="says">«¿Sigue siendo exigente? Sí. No te voy a decir que es sencillo, porque no lo es. Pero la <mark>tolerancia es diferente</mark>, el acompañamiento es diferente. Muchas mujeres hoy continúan su vida durante el tratamiento — trabajando, con su familia.»</span><span class="dir">Honestidad plena en la primera frase. Luego, esperanza real. No hacer promesas — mostrar posibilidad.</span></li><li><span class="says">«No dejes que el <mark>miedo de ayer</mark> te paralice hoy. Si tienes dudas sobre el proceso, pregúntame — para eso estoy aquí, para explicarte <mark>cómo funciona esto ahora</mark>.»</span><span class="dir">Cierre firme pero protector. Mirada directa, medio sonrisa al final.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«¿Tienes preguntas sobre el tratamiento actual? Escríbeme — te explico con calma, sin tecnicismos.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">quimioterapia / quimio</td><td class="arrow">→</td><td class="yes">tratamiento por la vena / el tratamiento fuerte</td></tr><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">el proceso / el tema serio</td></tr><tr><td class="no">mortalidad</td><td class="arrow">→</td><td class="yes">cuando llega tarde / casos graves</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Plano medio-cerrado. Expresión seria pero accesible desde el hook.</li><li>Texto en pantalla hook: 'El tratamiento de hace 20 años ≠ el de hoy' — usar el signo ≠ grande, llamativo.</li><li class="warn">Texto en pantalla NO debe decir 'quimioterapia', 'quimio', 'cáncer' ni 'mama'. Usar siempre los reemplazos del guion.</li><li>Música de fondo tenue, que suba levemente en el paso 3 para acompañar el momento de esperanza.</li><li class="warn">No insertar imágenes médicas reales, sueros ni hospitales reales en pantalla.</li><li>En subtítulos, resaltar la frase 'La tolerancia es diferente' con color de acento para que quede grabada.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>El miedo al tratamiento por la vena es uno de los más profundos que veo en consulta. Y lo entiendo — viene de historias reales, de lo que vivieron personas que amamos. 💗</p><p>Pero la medicina avanzó muchísimo en 20 años. Los medicamentos son distintos, los protocolos son distintos, y el manejo de los efectos secundarios mejoró de forma importante. ¿Sigue siendo exigente? Sí — no te voy a mentir. Pero la tolerancia es diferente, el acompañamiento es diferente. Muchas mujeres hoy continúan su vida durante el proceso.</p><p>No dejes que el miedo de ayer te paralice hoy. Si tienes dudas, pregúntame — para eso estoy aquí.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #bienestarfemenino #prevención #autocuidado #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="ficha" id="reel16">
+    <div class="fhead" style="background:#9B6A8A">
+      <div class="row">
+        <div>
+          <div class="num">🎬 Reel #16 · Origin</div>
+          <h2>Por qué la Dra no usa 'esa palabra' en la primera visita</h2>
+          <div class="intern">Tema interno: Filosofía de Yuli de no asustar con términos técnicos en el primer encuentro; usa lenguaje propio ('pelotica') para humanizar y construir calma antes que certezas · esto NO se publica así</div>
+        </div>
+        <div class="badges"><span class="badge">Semana 8</span><span class="badge">45–60 seg</span></div>
+      </div>
+    </div>
+    <div class="fbody">
+      <div class="sec"><div class="label"><span class="ic">🎣</span> El gancho (primeros 3 segundos)</div>
+        <div class="hook">
+          <div class="said">«¿Por qué no uso 'esa palabra' en tu primera visita conmigo? Porque hay algo que aprendí que cambió cómo ejerzo.»</div>
+          <div class="note">⤷ Acentúa <b>“cambió”</b>. Comenzar con tono íntimo, casi confesional. Pausa después de '¿por qué no uso esa palabra?' — dejar que la pregunta flote un segundo. Bajar la voz al decir 'cambió cómo ejerzo'.</div>
+          <div class="screen">📺 Texto en pantalla: <b>Hay una palabra que elijo no decir en tu primera consulta 🎀</b></div>
+        </div>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">🎤</span> Lo que dices (solo léelo natural)</div>
+        <ol class="guion"><li><span class="says">«Cuando empecé a ejercer, yo llegaba con todos mis términos técnicos listos. Nódulo, lesión, estudio histológico. Y me di cuenta de algo: <mark>la paciente se cerraba</mark>. Dejaba de escuchar.»</span><span class="dir">Tono narrativo, autobiográfico. Hablar con una leve sonrisa de quien ya aprendió eso. No condescendiente — honesta.</span></li><li><span class="says">«Porque escuchar 'lo que ninguna mujer quiere oír' en la <mark>primera visita</mark>, antes de tener certezas, antes de tener un plan — eso no prepara, eso <mark>paraliza</mark>.»</span><span class="dir">Subir levemente la voz en 'paraliza'. Pausa. Luego volver al tono cálido.</span></li><li><span class="says">«Entonces fui construyendo mis propias palabras. Si veo algo pequeño, digo 'hay una <mark>pelotica</mark> aquí'. Si necesito un estudio, digo 'vamos a mirarla de cerca'. Simple. <mark>Cercano</mark>. Sin quitar la verdad — pero sin añadirle terror a lo que todavía no tiene nombre.»</span><span class="dir">Al decir 'pelotica', que la cara se suavice — es su palabra, y ella lo sabe. Media sonrisa genuina. Hablar despacio en esta parte.</span></li><li><span class="says">«Mi trabajo no es darte miedo. Mi trabajo es <mark>acompañarte</mark> — desde la primera pregunta hasta que tengamos el mapa completo. Tú mereces calma <mark>y</mark> verdad, no una sin la otra.»</span><span class="dir">Cierre con convicción. Mirada directa al lente. Hablar la última frase despacio, como declaración.</span></li></ol>
+      </div>
+      <div class="sec"><div class="label"><span class="ic">👋</span> Cierre (últimos segundos)</div>
+        <div class="cta-box">«Si quieres una consulta donde te expliquen sin tecnicismos y sin susto, aquí estoy.»</div>
+      </div>
+      <div class="sec"><div class="metasafe">
+        <div class="label"><span class="ic">🚦</span> Lenguaje cuidado (para que Meta no nos cape)</div>
+        <table><tr><td class="no">cáncer</td><td class="arrow">→</td><td class="yes">lo que ninguna mujer quiere oír / esa palabra</td></tr><tr><td class="no">tumor / biopsia</td><td class="arrow">→</td><td class="yes">pelotica / mirarlo de cerca / estudio</td></tr><tr><td class="no">mama / mamas</td><td class="arrow">→</td><td class="yes">🎀 / senos / pecho</td></tr></table>
+      </div></div>
+      <div class="sec"><div class="thelyan">
+        <div class="label"><span class="ic">✂️</span> Indicaciones para Thelyan (edición)</div>
+        <ul><li>Este reel puede abrir con la Dra en plano más abierto — es un reel de historia personal, puede sentirse más íntimo y menos 'clínico'.</li><li>Al momento de decir 'pelotica', puede haber un texto en pantalla grande con esa palabra sola — es su firma, debe destacar.</li><li class="warn">Texto en pantalla NO debe decir 'cáncer', 'tumor', 'biopsia' ni 'mama'. Usar 'esa palabra', '🎀', 'mirarlo de cerca'.</li><li>Música de fondo más cálida que en los otros reels — tono introspectivo, como historia personal.</li><li class="warn">No insertar imágenes médicas reales. Este reel es 100% la Dra hablando — no necesita apoyo visual más allá de subtítulos y texto ocasional.</li><li>El último paso puede tener un corte a negro de 0.5 segundos antes de aparecer la pantalla de cierre con el CTA — para que la declaración final respire.</li></ul>
+      </div></div>
+      <div class="sec"><div class="label"><span class="ic">📝</span> Copy del post (Thelyan lo pega tal cual)</div>
+        <div class="copy"><span class="tagcopy">Copiar y pegar</span><p>Hay una palabra que elijo no decir en tu primera visita. No porque quiera esconderte algo — sino porque aprendí cuándo el lenguaje ayuda y cuándo asusta sin necesidad. 🎀</p><p>Cuando era nueva en esto, llegaba con todos mis términos técnicos. Y vi cómo la paciente se cerraba antes de que yo terminara la oración. Escuchar 'lo que ninguna mujer quiere oír' antes de tener certezas, antes de tener un plan — no prepara. Paraliza. Así que fui construyendo mis propias palabras: si veo algo pequeño, digo 'hay una pelotica aquí'. Si necesito un estudio, digo 'vamos a mirarla de cerca'. Sin quitar la verdad — pero sin añadirle terror a lo que todavía no tiene nombre.</p><p>Mi trabajo es acompañarte desde la primera pregunta. Tú mereces calma y verdad — no una sin la otra.</p><p>📍 Clínica de Mamas de Barquisimeto · ¿dudas? Escríbeme</p><p class="tags">#saludmamaria #bienestarfemenino #autocuidado #prevención #mujeres #Barquisimeto #chequeo</p></div>
+      </div>
+    </div>
+  </section></div>
+<div class="foot">
+  <div class="ft">«Te explicamos, no te asustamos»</div>
+  Kit de Contenido 60 días · ModoIngenia × Dra. Yulibeth Bermúdez
+</div>
+</body></html>
